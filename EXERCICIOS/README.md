@@ -21,3 +21,25 @@ Exercícios desenvolvidos ao longo do quarto período da disciplina de **Program
 - Abstração
 - Interfaces
 - Tratamento de exceções
+
+## ▶️ Como executar
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/claramirianp/PROGRAMACAO-ORIENTADA-A-OBJETOS.git
+   ```
+2. Acesse a pasta do exercício desejado:
+   ```bash
+   cd PROGRAMACAO-ORIENTADA-A-OBJETOS/EXERCICIOS/HERANCA
+   ```
+3. Compile e execute (exemplo em Java):
+   ```bash
+   javac *.java
+   java Main
+   ```
+
+## 👩‍💻 Autora
+
+**Clara Mirian Pereira Cardoso**
+Estudante de Sistemas de Informação – IFNMG, Campus Januária
+[GitHub](https://github.com/claramirianp)
